@@ -1,0 +1,266 @@
+/* --- Blueprint Service Page --- */
+.service-blueprint-page {
+    background: #020202;
+    color: #fff;
+    overflow: hidden;
+}
+
+.blueprint-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    padding: 140px 0;
+    align-items: center;
+}
+
+.status-tag {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: var(--primary);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dot-pulse {
+    width: 6px;
+    height: 6px;
+    background: var(--primary);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--primary);
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+.giant-h {
+    font-size: clamp(3.5rem, 8vw, 6.5rem);
+    line-height: 0.85;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.blueprint-visual {
+    position: relative;
+    padding: 40px;
+}
+
+.featured-mockup {
+    position: relative;
+    z-index: 2;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.featured-mockup img {
+    width: 100%;
+    filter: brightness(0.8);
+    transition: 0.6s ease;
+}
+
+/* Technical Line Background */
+.blueprint-bg-lines {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(255, 209, 0, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 209, 0, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: 1;
+    mask-image: radial-gradient(circle, black, transparent 80%);
+}
+
+/* Pillar Cards */
+.pillar-section { padding: 100px 0; }
+.pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.pillar-card {
+    background: #080808;
+    padding: 50px 40px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: 0.4s;
+}
+
+.pillar-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-10px);
+}
+
+.pillar-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+@media (max-width: 1024px) {
+    .blueprint-layout { grid-template-columns: 1fr; text-align: center; }
+    .pillar-grid { grid-template-columns: 1fr; }
+}
+/* --- Path Section Styling --- */
+.result-section {
+    padding: 100px 8%;
+    background: #020202;
+    position: relative;
+}
+
+.workflow-container {
+    margin: 60px auto;
+    max-width: 900px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 209, 0, 0.2);
+}
+
+.workflow-img {
+    width: 100%;
+    display: block;
+    filter: brightness(0.7);
+}
+
+.path-steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 80px;
+}
+
+.path-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column; /* Stack marker above text */
+    align-items: flex-start;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: 0.4s ease;
+}
+
+.path-item:hover {
+    border-color: var(--primary);
+    background: rgba(255, 209, 0, 0.03);
+}
+
+.path-marker {
+    width: 50px;
+    height: 50px;
+    background: var(--primary);
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(255, 209, 0, 0.3);
+}
+
+.path-content h4 {
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.path-content p {
+    color: #888;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Responsive Fix */
+@media (max-width: 992px) {
+    .path-steps {
+        flex-direction: column;
+    }
+}
+
+/* --- High-End Blueprint Hero --- */
+.blueprint-hero {
+    position: relative;
+    padding: 160px 0;
+    background: #000;
+    overflow: hidden;
+}
+
+/* Moving Aura Effect */
+.hero-aura {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 209, 0, 0.12) 0%, transparent 70%);
+    filter: blur(80px);
+    z-index: 0;
+    animation: aura-float 10s infinite alternate;
+}
+
+@keyframes aura-float {
+    from { transform: translate(0, 0); }
+    to { transform: translate(100px, 50px); }
+}
+
+.giant-h {
+    font-size: clamp(3.5rem, 8vw, 7.5rem); /* Larger typography */
+    line-height: 0.85;
+    font-weight: 900;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.simple-p {
+    max-width: 450px;
+    font-size: 1.2rem;
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* Image 3D Perspective */
+.image-perspective-wrap {
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.featured-mockup {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 50px 100px rgba(0,0,0,0.8);
+    transform: rotateY(-15deg) rotateX(5deg); /* Professional angle */
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.featured-mockup:hover {
+    transform: rotateY(0deg) rotateX(0deg) scale(1.05);
+}
+
+.glass-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+    pointer-events: none;
+}
+
+.premium-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 45px;
+}
